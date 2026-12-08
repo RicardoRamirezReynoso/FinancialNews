@@ -1,0 +1,451 @@
+// !$*UTF8*$!
+{
+archiveVersion = 1;
+classes = {
+
+};
+objectVersion = 77;
+objects = {
+C122085EBD5D6BAAE4649273 /* FinancialNewsApp.swift */ = {
+isa = PBXFileReference;
+lastKnownFileType = sourcecode.swift;
+path = "FinancialNewsApp.swift";
+sourceTree = "<group>";
+};
+E57FDD1DD5F21AB934B78590 /* FinancialNewsApp.swift */ = {
+isa = PBXBuildFile;
+fileRef = C122085EBD5D6BAAE4649273;
+};
+EB47F15EF63146871B6D911D /* App */ = {
+isa = PBXGroup;
+children = (
+C122085EBD5D6BAAE4649273 /* FinancialNewsApp.swift */,
+);
+path = "App";
+sourceTree = "<group>";
+};
+95BA632D8C906355C12D6D27 /* Assets.xcassets */ = {
+isa = PBXFileReference;
+lastKnownFileType = folder.assetcatalog;
+path = "Assets.xcassets";
+sourceTree = "<group>";
+};
+3516F3FF10CE2603408211B9 /* Assets.xcassets */ = {
+isa = PBXBuildFile;
+fileRef = 95BA632D8C906355C12D6D27;
+};
+DD3735CE657F2F2F5D2165B5 /* ArticleRowView.swift */ = {
+isa = PBXFileReference;
+lastKnownFileType = sourcecode.swift;
+path = "ArticleRowView.swift";
+sourceTree = "<group>";
+};
+A26CFEA15F4846EFF5D769BB /* ArticleRowView.swift */ = {
+isa = PBXBuildFile;
+fileRef = DD3735CE657F2F2F5D2165B5;
+};
+97E62F07746F8290E1E829DD /* ErrorView.swift */ = {
+isa = PBXFileReference;
+lastKnownFileType = sourcecode.swift;
+path = "ErrorView.swift";
+sourceTree = "<group>";
+};
+E066F0F95A814852C1BD31A4 /* ErrorView.swift */ = {
+isa = PBXBuildFile;
+fileRef = 97E62F07746F8290E1E829DD;
+};
+11AFDC36F15B8D0C9A7CA161 /* LoadingView.swift */ = {
+isa = PBXFileReference;
+lastKnownFileType = sourcecode.swift;
+path = "LoadingView.swift";
+sourceTree = "<group>";
+};
+C7DDB6C079456B702CF05761 /* LoadingView.swift */ = {
+isa = PBXBuildFile;
+fileRef = 11AFDC36F15B8D0C9A7CA161;
+};
+047A748E5F7A92AFAC9082A3 /* NewsVisuals.swift */ = {
+isa = PBXFileReference;
+lastKnownFileType = sourcecode.swift;
+path = "NewsVisuals.swift";
+sourceTree = "<group>";
+};
+4C2A1DA1385FB10E5F17006E /* NewsVisuals.swift */ = {
+isa = PBXBuildFile;
+fileRef = 047A748E5F7A92AFAC9082A3;
+};
+BC96266169F594F468B49A72 /* Components */ = {
+isa = PBXGroup;
+children = (
+DD3735CE657F2F2F5D2165B5 /* ArticleRowView.swift */,
+97E62F07746F8290E1E829DD /* ErrorView.swift */,
+11AFDC36F15B8D0C9A7CA161 /* LoadingView.swift */,
+047A748E5F7A92AFAC9082A3 /* NewsVisuals.swift */,
+);
+path = "Components";
+sourceTree = "<group>";
+};
+8E5E3C174CC474F84C0795CD /* ArticleDetailView.swift */ = {
+isa = PBXFileReference;
+lastKnownFileType = sourcecode.swift;
+path = "ArticleDetailView.swift";
+sourceTree = "<group>";
+};
+39A45FC9F5F4C974433A6271 /* ArticleDetailView.swift */ = {
+isa = PBXBuildFile;
+fileRef = 8E5E3C174CC474F84C0795CD;
+};
+E97A287BDF1A916C39ECBA58 /* ArticleDetailViewModel.swift */ = {
+isa = PBXFileReference;
+lastKnownFileType = sourcecode.swift;
+path = "ArticleDetailViewModel.swift";
+sourceTree = "<group>";
+};
+0DC78DD5D9C1521E3480A6D3 /* ArticleDetailViewModel.swift */ = {
+isa = PBXBuildFile;
+fileRef = E97A287BDF1A916C39ECBA58;
+};
+68F585C2A67C4D47AEEE7AAC /* ArticleDetail */ = {
+isa = PBXGroup;
+children = (
+8E5E3C174CC474F84C0795CD /* ArticleDetailView.swift */,
+E97A287BDF1A916C39ECBA58 /* ArticleDetailViewModel.swift */,
+);
+path = "ArticleDetail";
+sourceTree = "<group>";
+};
+5F8CA8D9E4EE4C19F006C1BF /* ArticleListView.swift */ = {
+isa = PBXFileReference;
+lastKnownFileType = sourcecode.swift;
+path = "ArticleListView.swift";
+sourceTree = "<group>";
+};
+AD7A6E7EB7F0FA46E89EFD41 /* ArticleListView.swift */ = {
+isa = PBXBuildFile;
+fileRef = 5F8CA8D9E4EE4C19F006C1BF;
+};
+2385025C87A6BB2B8BC25A12 /* ArticleListViewModel.swift */ = {
+isa = PBXFileReference;
+lastKnownFileType = sourcecode.swift;
+path = "ArticleListViewModel.swift";
+sourceTree = "<group>";
+};
+DDE0DA71AB8F7FD43660505F /* ArticleListViewModel.swift */ = {
+isa = PBXBuildFile;
+fileRef = 2385025C87A6BB2B8BC25A12;
+};
+7A6CBAF2F5E9D344FFE8BF10 /* ArticleList */ = {
+isa = PBXGroup;
+children = (
+5F8CA8D9E4EE4C19F006C1BF /* ArticleListView.swift */,
+2385025C87A6BB2B8BC25A12 /* ArticleListViewModel.swift */,
+);
+path = "ArticleList";
+sourceTree = "<group>";
+};
+B3AB1D54FFB199A2A381A3B9 /* SavedArticlesView.swift */ = {
+isa = PBXFileReference;
+lastKnownFileType = sourcecode.swift;
+path = "SavedArticlesView.swift";
+sourceTree = "<group>";
+};
+EB866BD899527903EB6BC2F2 /* SavedArticlesView.swift */ = {
+isa = PBXBuildFile;
+fileRef = B3AB1D54FFB199A2A381A3B9;
+};
+395B94ACB1B0D73D48EBC827 /* Saved */ = {
+isa = PBXGroup;
+children = (
+B3AB1D54FFB199A2A381A3B9 /* SavedArticlesView.swift */,
+);
+path = "Saved";
+sourceTree = "<group>";
+};
+19376F894796A93082F2DA5B /* Features */ = {
+isa = PBXGroup;
+children = (
+68F585C2A67C4D47AEEE7AAC /* ArticleDetail */,
+7A6CBAF2F5E9D344FFE8BF10 /* ArticleList */,
+395B94ACB1B0D73D48EBC827 /* Saved */,
+);
+path = "Features";
+sourceTree = "<group>";
+};
+84B0BC4206DA4E80F21FCCAF /* Article.swift */ = {
+isa = PBXFileReference;
+lastKnownFileType = sourcecode.swift;
+path = "Article.swift";
+sourceTree = "<group>";
+};
+3066AB22E681A41CA20D0C42 /* Article.swift */ = {
+isa = PBXBuildFile;
+fileRef = 84B0BC4206DA4E80F21FCCAF;
+};
+D86E9D915CB2CE2EFEDAF520 /* ArticleDTO.swift */ = {
+isa = PBXFileReference;
+lastKnownFileType = sourcecode.swift;
+path = "ArticleDTO.swift";
+sourceTree = "<group>";
+};
+459D5F4FC539F83EB2AC08A2 /* ArticleDTO.swift */ = {
+isa = PBXBuildFile;
+fileRef = D86E9D915CB2CE2EFEDAF520;
+};
+35000067E0F8F8497834BF90 /* Models */ = {
+isa = PBXGroup;
+children = (
+84B0BC4206DA4E80F21FCCAF /* Article.swift */,
+D86E9D915CB2CE2EFEDAF520 /* ArticleDTO.swift */,
+);
+path = "Models";
+sourceTree = "<group>";
+};
+83F6FF55BFBF42C87819C98B /* APIClient.swift */ = {
+isa = PBXFileReference;
+lastKnownFileType = sourcecode.swift;
+path = "APIClient.swift";
+sourceTree = "<group>";
+};
+F7F3C71BA8A5F24EF30284A6 /* APIClient.swift */ = {
+isa = PBXBuildFile;
+fileRef = 83F6FF55BFBF42C87819C98B;
+};
+CD47EBBDED52177AD7CCF882 /* APIError.swift */ = {
+isa = PBXFileReference;
+lastKnownFileType = sourcecode.swift;
+path = "APIError.swift";
+sourceTree = "<group>";
+};
+D59656DC186B599CE9DD32D8 /* APIError.swift */ = {
+isa = PBXBuildFile;
+fileRef = CD47EBBDED52177AD7CCF882;
+};
+CCC9C22FC2637A5CEB4E2D48 /* ArticleService.swift */ = {
+isa = PBXFileReference;
+lastKnownFileType = sourcecode.swift;
+path = "ArticleService.swift";
+sourceTree = "<group>";
+};
+3D138FF09CB7F10DBB12604B /* ArticleService.swift */ = {
+isa = PBXBuildFile;
+fileRef = CCC9C22FC2637A5CEB4E2D48;
+};
+CDD7461D1626897EDC842667 /* Networking */ = {
+isa = PBXGroup;
+children = (
+83F6FF55BFBF42C87819C98B /* APIClient.swift */,
+CD47EBBDED52177AD7CCF882 /* APIError.swift */,
+CCC9C22FC2637A5CEB4E2D48 /* ArticleService.swift */,
+);
+path = "Networking";
+sourceTree = "<group>";
+};
+4189423015E5B35AAD7CFDA2 /* ArticleRepository.swift */ = {
+isa = PBXFileReference;
+lastKnownFileType = sourcecode.swift;
+path = "ArticleRepository.swift";
+sourceTree = "<group>";
+};
+F4E091EE9ACCFF3BDA549464 /* ArticleRepository.swift */ = {
+isa = PBXBuildFile;
+fileRef = 4189423015E5B35AAD7CFDA2;
+};
+F26A4260DE755FCDB3B8B159 /* Persistence */ = {
+isa = PBXGroup;
+children = (
+4189423015E5B35AAD7CFDA2 /* ArticleRepository.swift */,
+);
+path = "Persistence";
+sourceTree = "<group>";
+};
+FC35D72B5CD3A5C3E5D88157 /* Constants.swift */ = {
+isa = PBXFileReference;
+lastKnownFileType = sourcecode.swift;
+path = "Constants.swift";
+sourceTree = "<group>";
+};
+0E02A58BAEB30768768C3BC8 /* Constants.swift */ = {
+isa = PBXBuildFile;
+fileRef = FC35D72B5CD3A5C3E5D88157;
+};
+D698DB74E6B0938409EE4F15 /* Utils */ = {
+isa = PBXGroup;
+children = (
+FC35D72B5CD3A5C3E5D88157 /* Constants.swift */,
+);
+path = "Utils";
+sourceTree = "<group>";
+};
+000000000000000000000001 /* FinancialNews */ = {
+isa = PBXGroup;
+children = (
+EB47F15EF63146871B6D911D /* App */,
+95BA632D8C906355C12D6D27 /* Assets.xcassets */,
+BC96266169F594F468B49A72 /* Components */,
+19376F894796A93082F2DA5B /* Features */,
+35000067E0F8F8497834BF90 /* Models */,
+CDD7461D1626897EDC842667 /* Networking */,
+F26A4260DE755FCDB3B8B159 /* Persistence */,
+D698DB74E6B0938409EE4F15 /* Utils */,
+);
+path = "FinancialNews";
+sourceTree = "<group>";
+};
+000000000000000000000002 = {
+isa = "PBXFileReference";
+explicitFileType = "wrapper.application";
+path = "FinancialNews.app";
+sourceTree = "BUILT_PRODUCTS_DIR";
+};
+000000000000000000000003 = {
+isa = "PBXGroup";
+children = ("000000000000000000000001", "000000000000000000000002");
+sourceTree = "<group>";
+};
+000000000000000000000004 = {
+isa = "XCRemoteSwiftPackageReference";
+repositoryURL = "https://github.com/onevcat/Kingfisher.git";
+requirement = {
+kind = "upToNextMajorVersion";
+minimumVersion = "8.0.0";
+};
+};
+000000000000000000000005 = {
+isa = "XCSwiftPackageProductDependency";
+package = "000000000000000000000004";
+productName = "Kingfisher";
+};
+000000000000000000000006 = {
+isa = "PBXBuildFile";
+productRef = "000000000000000000000005";
+};
+000000000000000000000007 = {
+isa = "PBXSourcesBuildPhase";
+buildActionMask = 2147483647;
+files = (
+E57FDD1DD5F21AB934B78590 /* FinancialNewsApp.swift */,
+A26CFEA15F4846EFF5D769BB /* ArticleRowView.swift */,
+E066F0F95A814852C1BD31A4 /* ErrorView.swift */,
+C7DDB6C079456B702CF05761 /* LoadingView.swift */,
+4C2A1DA1385FB10E5F17006E /* NewsVisuals.swift */,
+39A45FC9F5F4C974433A6271 /* ArticleDetailView.swift */,
+0DC78DD5D9C1521E3480A6D3 /* ArticleDetailViewModel.swift */,
+AD7A6E7EB7F0FA46E89EFD41 /* ArticleListView.swift */,
+DDE0DA71AB8F7FD43660505F /* ArticleListViewModel.swift */,
+EB866BD899527903EB6BC2F2 /* SavedArticlesView.swift */,
+3066AB22E681A41CA20D0C42 /* Article.swift */,
+459D5F4FC539F83EB2AC08A2 /* ArticleDTO.swift */,
+F7F3C71BA8A5F24EF30284A6 /* APIClient.swift */,
+D59656DC186B599CE9DD32D8 /* APIError.swift */,
+3D138FF09CB7F10DBB12604B /* ArticleService.swift */,
+F4E091EE9ACCFF3BDA549464 /* ArticleRepository.swift */,
+0E02A58BAEB30768768C3BC8 /* Constants.swift */,
+);
+runOnlyForDeploymentPostprocessing = 0;
+};
+000000000000000000000008 = {
+isa = "PBXFrameworksBuildPhase";
+buildActionMask = 2147483647;
+files = ("000000000000000000000006");
+runOnlyForDeploymentPostprocessing = 0;
+};
+000000000000000000000009 = {
+isa = "PBXResourcesBuildPhase";
+buildActionMask = 2147483647;
+files = (
+3516F3FF10CE2603408211B9 /* Assets.xcassets */,
+);
+runOnlyForDeploymentPostprocessing = 0;
+};
+00000000000000000000000a = {
+isa = "XCBuildConfiguration";
+name = "Debug";
+buildSettings = {
+PRODUCT_NAME = "FinancialNews";
+PRODUCT_BUNDLE_IDENTIFIER = "com.example.FinancialNews";
+GENERATE_INFOPLIST_FILE = "YES";
+INFOPLIST_KEY_UILaunchScreen_Generation = "YES";
+INFOPLIST_KEY_UIApplicationSceneManifest_Generation = "YES";
+TARGETED_DEVICE_FAMILY = "1,2";
+SWIFT_VERSION = "5.0";
+MARKETING_VERSION = "1.0";
+CURRENT_PROJECT_VERSION = "1";
+SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+};
+};
+00000000000000000000000b = {
+isa = "XCBuildConfiguration";
+name = "Release";
+buildSettings = {
+PRODUCT_NAME = "FinancialNews";
+PRODUCT_BUNDLE_IDENTIFIER = "com.example.FinancialNews";
+GENERATE_INFOPLIST_FILE = "YES";
+INFOPLIST_KEY_UILaunchScreen_Generation = "YES";
+INFOPLIST_KEY_UIApplicationSceneManifest_Generation = "YES";
+TARGETED_DEVICE_FAMILY = "1,2";
+SWIFT_VERSION = "5.0";
+MARKETING_VERSION = "1.0";
+CURRENT_PROJECT_VERSION = "1";
+};
+};
+00000000000000000000000c = {
+isa = "XCConfigurationList";
+buildConfigurations = ("00000000000000000000000a", "00000000000000000000000b");
+defaultConfigurationName = "Release";
+defaultConfigurationIsVisible = 0;
+};
+000000000000000100000000 = {
+isa = "PBXNativeTarget";
+name = "FinancialNews";
+productName = "FinancialNews";
+productReference = "000000000000000000000002";
+productType = "com.apple.product-type.application";
+buildRules = ();
+dependencies = ();
+packageProductDependencies = ("000000000000000000000005");
+buildPhases = ("000000000000000000000007", "000000000000000000000008", "000000000000000000000009");
+buildConfigurationList = "00000000000000000000000c";
+};
+00000000000000000000000d = {
+isa = "XCBuildConfiguration";
+name = "Debug";
+buildSettings = {
+SDKROOT = "iphoneos";
+SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+CLANG_ENABLE_MODULES = "YES";
+SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+ONLY_ACTIVE_ARCH = YES;
+};
+};
+00000000000000000000000e = {
+isa = "XCBuildConfiguration";
+name = "Release";
+buildSettings = {
+SDKROOT = "iphoneos";
+SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+CLANG_ENABLE_MODULES = "YES";
+};
+};
+00000000000000000000000f = {
+isa = "XCConfigurationList";
+buildConfigurations = ("00000000000000000000000d", "00000000000000000000000e");
+defaultConfigurationName = "Release";
+defaultConfigurationIsVisible = 0;
+};
+000000000000000000000010 = {
+isa = "PBXProject";
+buildConfigurationList = "00000000000000000000000f";
+mainGroup = "000000000000000000000003";
+targets = ("000000000000000100000000");
+packageReferences = ("000000000000000000000004");
+developmentRegion = "es";
+knownRegions = ("es", "Base");
+projectDirPath = "";
+projectRoot = "";
+compatibilityVersion = "Xcode 16.0";
+};
+};
+rootObject = "000000000000000000000010";
+}
